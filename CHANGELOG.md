@@ -3,6 +3,11 @@
 Notable changes, newest first. Dates are the day the work landed on `main`.
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.1.1 — 2026-12-05
+
+### Fixed
+- Bumped `cookie` to 0.18.3 (Dependabot advisory, pulled in through Tauri).
+
 ## 0.1.0 — 2026-09-18
 
 First release. Read the known gaps at the bottom before installing.
